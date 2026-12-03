@@ -1,0 +1,23 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+
+# Dependencies and editor state
+node_modules/
+vendor/
+.vscode/
+.idea/
+
+# Logs, caches and temporary files
+*.log
+*.tmp
+*_temp.*
+.cache/
+.DS_Store
+Thumbs.db
