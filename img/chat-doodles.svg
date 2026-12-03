@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="500" viewBox="0 0 320 500">
+<defs>
+<g id="heart"><path d="M16 27 5 16C-3 6 10-1 16 8 22-1 35 6 27 16Z"/></g>
+<g id="chat"><path d="M4 5h24v17H15l-7 6v-6H4Z"/><path d="M9 11h14M9 16h9"/></g>
+<g id="camera"><path d="M3 10h6l3-5h8l3 5h6v18H3Z"/><circle cx="16" cy="18" r="6"/><path d="M25 13h1"/></g>
+<g id="planet"><circle cx="16" cy="16" r="10"/><ellipse cx="16" cy="16" rx="19" ry="5" transform="rotate(-28 16 16)"/><path d="m24 0 1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/></g>
+<g id="rocket"><path d="M11 22c-1-10 5-18 17-19 0 12-8 18-18 18ZM11 12l-7 2-2 9 9-3M20 21l-2 9-9 2 2-9M5 27l-3 4M8 28l-2 4"/><circle cx="21" cy="10" r="3"/></g>
+<g id="music"><path d="M12 24V7l16-4v17M12 12l16-4"/><ellipse cx="7" cy="25" rx="5" ry="4"/><ellipse cx="23" cy="21" rx="5" ry="4"/></g>
+<g id="coffee"><path d="M5 12h19v11c0 10-19 10-19 0ZM24 15h4c7 0 5 9-4 9M3 32h25M9 7c-4-4 4-4 0-8M16 7c-4-4 4-4 0-8"/></g>
+<g id="plane"><path d="m1 12 30-10-10 30-6-13ZM15 19 31 2M15 19l-1 9 5-5"/></g>
+<g id="star"><path d="m16 1 4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1Z"/></g>
+<g id="headphones"><path d="M3 23V16a13 13 0 0 1 26 0v7M3 16h5v14H3c-4 0-4-14 0-14ZM29 16h-5v14h5c4 0 4-14 0-14Z"/></g>
+<g id="pizza"><path d="m4 29 6-25c9 0 16 5 20 13ZM9 8c7 0 13 4 17 11"/><circle cx="12" cy="16" r="2"/><circle cx="17" cy="22" r="2"/><path d="m8 23 2 1"/></g>
+<g id="leaf"><path d="M5 28C-3 7 12 2 30 3c-2 19-7 31-25 25ZM5 28 25 8M11 21l-2-8M16 16l8 1"/></g>
+<g id="cloud"><path d="M8 25C-4 25-1 11 8 12 8-1 27 0 26 13c12-1 12 13 2 12ZM11 30l-3 5M21 30l-3 5"/></g>
+<g id="gift"><path d="M3 12h26v7H3ZM6 19v13h20V19M16 12v20M16 12C0 11 6-3 16 12c10-15 16-1 0 0Z"/></g>
+<g id="smile"><circle cx="16" cy="16" r="14"/><path d="M8 19q8 12 16 0M10 10v3M22 10v3"/></g>
+<g id="spark"><path d="m10 0 2 8 8 2-8 2-2 8-2-8-8-2 8-2ZM26 21v8M22 25h8"/></g>
+</defs>
+<g fill="none" stroke="#aebac1" stroke-opacity=".14" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(12 18) rotate(-18 16 16) scale(0.875)"><use href="#heart"/></g>
+<g transform="translate(79 10) rotate(12 16 16) scale(1.09375)"><use href="#rocket"/></g>
+<g transform="translate(154 20) rotate(-12 16 16) scale(0.90625)"><use href="#coffee"/></g>
+<g transform="translate(232 12) rotate(15 16 16) scale(1.03125)"><use href="#planet"/></g>
+<g transform="translate(286 48) rotate(12 16 16) scale(0.6875)"><use href="#spark"/></g>
+<g transform="translate(37 83) rotate(15 16 16) scale(1.0)"><use href="#camera"/></g>
+<g transform="translate(116 76) rotate(-16 16 16) scale(0.9375)"><use href="#music"/></g>
+<g transform="translate(194 78) rotate(5 16 16) scale(0.9375)"><use href="#plane"/></g>
+<g transform="translate(260 104) rotate(-25 16 16) scale(1.0)"><use href="#leaf"/></g>
+<g transform="translate(5 155) rotate(-10 16 16) scale(0.875)"><use href="#smile"/></g>
+<g transform="translate(77 147) rotate(20 16 16) scale(1.0)"><use href="#pizza"/></g>
+<g transform="translate(155 151) rotate(-8 16 16) scale(0.75)"><use href="#star"/></g>
+<g transform="translate(218 167) rotate(14 16 16) scale(0.96875)"><use href="#chat"/></g>
+<g transform="translate(277 185) rotate(-18 16 16) scale(0.9375)"><use href="#headphones"/></g>
+<g transform="translate(34 221) rotate(-15 16 16) scale(0.96875)"><use href="#gift"/></g>
+<g transform="translate(118 221) rotate(12 16 16) scale(1.0)"><use href="#cloud"/></g>
+<g transform="translate(187 236) rotate(22 16 16) scale(0.78125)"><use href="#heart"/></g>
+<g transform="translate(251 250) rotate(-16 16 16) scale(1.03125)"><use href="#rocket"/></g>
+<g transform="translate(9 296) rotate(-16 16 16) scale(0.875)"><use href="#plane"/></g>
+<g transform="translate(79 292) rotate(-10 16 16) scale(0.9375)"><use href="#camera"/></g>
+<g transform="translate(160 303) rotate(16 16 16) scale(0.6875)"><use href="#spark"/></g>
+<g transform="translate(211 317) rotate(10 16 16) scale(0.875)"><use href="#coffee"/></g>
+<g transform="translate(282 328) rotate(15 16 16) scale(0.875)"><use href="#music"/></g>
+<g transform="translate(38 365) rotate(15 16 16) scale(0.90625)"><use href="#leaf"/></g>
+<g transform="translate(118 371) rotate(-5 16 16) scale(0.96875)"><use href="#planet"/></g>
+<g transform="translate(194 387) rotate(-12 16 16) scale(0.9375)"><use href="#chat"/></g>
+<g transform="translate(261 398) rotate(-18 16 16) scale(0.9375)"><use href="#pizza"/></g>
+<g transform="translate(3 433) rotate(9 16 16) scale(0.6875)"><use href="#star"/></g>
+<g transform="translate(73 437) rotate(12 16 16) scale(0.9375)"><use href="#headphones"/></g>
+<g transform="translate(154 443) rotate(-15 16 16) scale(0.8125)"><use href="#smile"/></g>
+<g transform="translate(232 452) rotate(5 16 16) scale(0.625)"><use href="#spark"/></g>
+<g transform="translate(290 462) rotate(-10 16 16) scale(0.6875)"><use href="#heart"/></g>
+</g>
+</svg>

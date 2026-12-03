@@ -8,3 +8,4 @@
 <script src="js/lenis.min.js"></script>
 <script src="js/fx.js"></script>
 <script src="js/motion.js"></script>
+<script src="js/ambient-neon.js"></script>
