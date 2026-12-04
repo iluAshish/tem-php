@@ -18,10 +18,20 @@
     )
     .join('');
   const form = $('#leadForm');
+  const phone = $('#fPhone');
+  const validatePhone = () => {
+    const valid = /^\+?\d{10,15}$/.test(phone.value.trim().replace(/[\s()-]/g, ''));
+    phone.setCustomValidity(valid ? '' : 'Enter a valid phone number (10–15 digits).');
+  };
+  phone.addEventListener('input', validatePhone);
   form.addEventListener('submit', (e) => {
     e.preventDefault();
+    validatePhone();
     form.classList.add('was-validated');
-    if (!form.checkValidity()) return;
+    if (!form.checkValidity()) {
+      form.querySelector(':invalid').focus();
+      return;
+    }
     form.style.display = 'none';
     $('#done').style.display = 'block';
   });

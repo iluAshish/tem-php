@@ -3,7 +3,7 @@
   const $ = (s) => document.querySelector(s);
   if (!$('#waChat')) return;
   // ===== WhatsApp phone demo =====
-  const WA_NUMBER = '910000000000'; // <-- your WhatsApp number: country code + number, digits only
+  const WA_NUMBER = '919315123094'; // WhatsApp number: country code + number, digits only
   // WhatsApp → Calls → "New call link" → choose Voice / Video → Copy. Paste both links here.
   const WA_VOICE_LINK = ''; // e.g. 'https://call.whatsapp.com/voice/AbCdEf123'
   const WA_VIDEO_LINK = ''; // e.g. 'https://call.whatsapp.com/video/AbCdEf123'

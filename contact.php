@@ -21,7 +21,7 @@ require __DIR__ . '/includes/bootstrap.php';
       </div>
     </header>
     <main>
-      <?php component('cta-terminal'); ?>
+      <?php component('contact-form'); ?>
       <section class="band contact-chat">
         <div class="container">
           <div class="row align-items-center g-5">
@@ -29,9 +29,6 @@ require __DIR__ . '/includes/bootstrap.php';
               <span class="kicker">Prefer a conversation?</span>
               <h2>Start with a quick hello.</h2>
               <p class="lead"> Use our WhatsApp chat to tell us about your project. </p>
-              <p class="sample">
-                The WhatsApp number and contact details are placeholders until configured.
-              </p>
             </div>
             <div class="col-lg-6"><?php component('whatsapp'); ?></div>
           </div>

@@ -12,14 +12,15 @@
         <div class="cinfo">
           <b>Email</b><a href="mailto:hello@mightywarners.com">hello@mightywarners.com</a>
         </div>
-        <div class="cinfo"> <b>Phone / WhatsApp</b><span>+91 00000 00000</span> </div>
+        <div class="cinfo"><b>Phone</b><a href="tel:+919315123094">+91 93151 23094</a></div>
+        <div class="cinfo"><b>WhatsApp</b><a href="https://wa.me/919315123094" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
         <div class="page-style-8 cinfo">
           <b>Studio</b><span>India · Serving clients worldwide</span>
         </div>
-        <p class="sample mt-2"> Placeholder contact details — update before going live. </p>
       </div>
       <div class="col-lg-7">
         <form id="leadForm" novalidate>
+          <p class="sample">Fields marked * are mandatory.</p>
           <div class="row g-4">
             <div class="col-sm-6">
               <label class="form-label" for="fName">Name*</label
@@ -36,6 +37,11 @@
                 placeholder="you@company.com"
               />
               <div class="invalid-feedback">Enter a valid email.</div>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="fPhone">Phone*</label>
+              <input type="tel" class="form-control" id="fPhone" required autocomplete="tel" placeholder="+91 98765 43210" pattern="[+]?[0-9\s()-]{10,20}" />
+              <div class="invalid-feedback">Enter a valid phone number (10–15 digits).</div>
             </div>
             <div class="col-sm-6">
               <label class="form-label" for="fCo">Company</label

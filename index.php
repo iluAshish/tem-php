@@ -151,7 +151,7 @@ require __DIR__ . '/includes/bootstrap.php';
 
     <!-- ===================== CONTACT ===================== -->
 
-    <?php component('cta-terminal'); ?>
+    <?php component('contact-form'); ?>
 
     <!-- ===================== FOOTER ===================== -->
     <?php component('footer'); ?> <?php require __DIR__ . '/includes/scripts.php'; ?>

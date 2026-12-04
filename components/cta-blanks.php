@@ -6,7 +6,7 @@ component_script('js/cta-blanks.js');
 <section
   class="band cta-blanks"
   id="contact-blanks"
-  data-wa-number="<?= e($options['whatsapp'] ?? '910000000000') ?>"
+  data-wa-number="<?= e($options['whatsapp'] ?? '919315123094') ?>"
   data-email="<?= e($options['email'] ?? 'hello@mightywarners.com') ?>"
 >
   <div class="container">
@@ -133,10 +133,9 @@ component_script('js/cta-blanks.js');
 
     <div class="reach">
       <a href="mailto:hello@mightywarners.com"><b>Email</b>hello@mightywarners.com</a>
-      <div><b>Phone / WhatsApp</b><span class="ml-phone">+91 00000 00000</span></div>
+      <div><b>Phone / WhatsApp</b><a class="ml-phone" href="tel:+919315123094">+91 93151 23094</a></div>
       <div><b>Studio</b>India · Serving clients worldwide</div>
     </div>
-    <p class="sample mt-2">Placeholder contact details — update before going live.</p>
   </div>
   <div class="ml-toast" id="mlToast" role="status"></div>
 </section>

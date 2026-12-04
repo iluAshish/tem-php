@@ -7,7 +7,7 @@ component_script('js/cta-terminal.js');
 <section
   class="terminal-cta"
   id="contact-terminal"
-  data-wa-number="<?= e($options['whatsapp'] ?? '910000000000') ?>"
+  data-wa-number="<?= e($options['whatsapp'] ?? '919315123094') ?>"
   data-email="<?= e($options['email'] ?? 'hello@mightywarners.com') ?>"
 >
   <div class="wrap">
